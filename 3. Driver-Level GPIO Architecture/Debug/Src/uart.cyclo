@@ -1,0 +1,8 @@
+C:/Users/Saket/STM32CubeIDE/workspace_1.19.0/STM32Cube_FW_F4_V1.28.0/Drivers/CMSIS/Include/core_cm4.h:2064:26:ITM_SendChar	4
+../Src/uart.c:30:5:__io_putchar	1
+../Src/uart.c:36:6:uart_init	1
+../Src/uart.c:63:6:send_uart	2
+../Src/uart.c:69:6:recive_uart	2
+../Src/uart.c:75:17:compute_buadrate	1
+../Src/uart.c:79:6:led_on	1
+../Src/uart.c:82:6:led_off	1

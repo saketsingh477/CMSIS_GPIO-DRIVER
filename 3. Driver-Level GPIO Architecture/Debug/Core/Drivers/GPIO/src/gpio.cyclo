@@ -1,0 +1,5 @@
+../Core/Drivers/GPIO/src/gpio.c:4:13:gpio_clock_enable	7
+../Core/Drivers/GPIO/src/gpio.c:15:6:gpio_init	3
+../Core/Drivers/GPIO/src/gpio.c:39:6:gpio_write	3
+../Core/Drivers/GPIO/src/gpio.c:50:6:gpio_toggle	3
+../Core/Drivers/GPIO/src/gpio.c:61:9:gpio_read	2

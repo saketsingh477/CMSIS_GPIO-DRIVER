@@ -1,0 +1,8 @@
+C:/Users/Saket/STM32CubeIDE/workspace_1.19.0/STM32Cube_FW_F4_V1.28.0/Drivers/CMSIS/Include/core_cm4.h:2064:26:ITM_SendChar	16	static,ignoring_inline_asm
+../Src/uart.c:30:5:__io_putchar	16	static
+../Src/uart.c:36:6:uart_init	8	static
+../Src/uart.c:63:6:send_uart	16	static
+../Src/uart.c:69:6:recive_uart	4	static
+../Src/uart.c:75:17:compute_buadrate	16	static
+../Src/uart.c:79:6:led_on	4	static
+../Src/uart.c:82:6:led_off	4	static
